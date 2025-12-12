@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">My Portfolio</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hello, I'm Affe odafe</h1>
+            <p>Web Developer | Designer | Creative Thinker</p>
+            <a href="#contact" class="btn">Get In Touch</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <img src="Owen's picture.jpg" alt="Profile Picture" class="profile-img">
+                <p>I'm a passionate web developer with experience in creating responsive and user-friendly websites. I love turning ideas into digital realities. With a background in [Your Background], I specialize in front-end technologies and enjoy collaborating on innovative projects.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill">
+                    <img src="html logo.png" alt="HTML Icon">
+                    <h3>HTML</h3>
+                </div>
+                <div class="skill">
+                    <img src="css logo.png" alt="CSS Icon">
+                    <h3>CSS</h3>
+                </div>
+                <div class="skill">
+                    <img src="js logo.png" alt="JavaScript Icon">
+                    <h3>JavaScript</h3>
+                </div>
+                <div class="skill">
+                    <img src="react icon.jpg" alt="React Icon">
+                    <h3>React</h3>
+                </div>
+                <div class="skill">
+                    <img src="node icon.png" alt="Node.js Icon">
+                    <h3>Node.js</h3>
+                </div>
+                <div class="skill">
+                    <img src="python logo.png" alt="Python Icon">
+                    <h3>Python</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project" data-project="1">
+                    <img src="https://via.placeholder.com/300x200" alt="Project 1">
+                    <h3>E-Commerce Site</h3>
+                    <p>A responsive e-commerce site built with HTML, CSS, and JS.</p>
+                    <button class="btn view-project">View Details</button>
+                </div>
+                <div class="project" data-project="2">
+                    <img src="https://via.placeholder.com/300x200" alt="Project 2">
+                    <h3>Portfolio Website</h3>
+                    <p>A portfolio website showcasing modern design techniques.</p>
+                    <button class="btn view-project">View Details</button>
+                </div>
+                <div class="project" data-project="3">
+                    <img src="https://via.placeholder.com/300x200" alt="Project 3">
+                    <h3>Blog Platform</h3>
+                    <p>A blog platform with dynamic content loading.</p>
+                    <button class="btn view-project">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <div class="container">
+            <h2>Testimonials</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <p>"[Your Name] delivered an outstanding website that exceeded our expectations!"</p>
+                    <cite>- Client A</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"Professional, creative, and timely. Highly recommend!"</p>
+                    <cite>- Client B</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <form id="contact-form">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <textarea id="message" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Modal for Project Details -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-description"></p>
+            <a href="#" id="modal-link" class="btn">View Live</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Affe Odafe. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">LinkedIn</a>
+                <a href="#">GitHub</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
